@@ -6,6 +6,7 @@
 ![Wails](https://img.shields.io/badge/Wails-2.11.0-green)
 ![Go](https://img.shields.io/badge/Go-1.25+-00ADD8)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+<img width="1384" height="861" alt="app" src="https://github.com/user-attachments/assets/55e6e5bc-8f7d-496c-b8cc-88e18ac55b1d" />
 
 ## 功能特性
 
