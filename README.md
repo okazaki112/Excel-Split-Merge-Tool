@@ -49,7 +49,7 @@
 ## 下载安装
 
 ### 最新版本
-从 [Releases](https://github.com/yourusername/excel-split-merge-tool/releases) 页面下载最新版本的安装包。
+从 [Releases](https://github.com/okazaki112/Excel-Split-Merge-Tool/releases) 页面下载最新版本的安装包。
 
 ### 安装步骤
 1. 下载 `excel-split-merge-tool.exe`
